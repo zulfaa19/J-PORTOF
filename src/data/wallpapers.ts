@@ -1,0 +1,213 @@
+export interface WallpaperItem {
+  id: string
+  label: string
+  subtitle: string
+  category: 'motion' | 'still'
+  kind: 'video' | 'image'
+  background: string
+  preview: string
+  thumbnail: string
+  poster?: string
+  videoSrc?: string
+  imageSrc?: string
+  isLight?: boolean
+}
+
+export const WALLPAPERS: WallpaperItem[] = [
+  {
+    id: 'prism',
+    label: 'Prism',
+    subtitle: 'Architectural violet & azure vertical light bands',
+    category: 'motion',
+    kind: 'video',
+    background:
+      'linear-gradient(135deg, rgb(30, 58, 184) 0%, rgb(127, 168, 240) 32%, rgb(142, 91, 232) 62%, rgb(248, 184, 232) 100%)',
+    preview:
+      'linear-gradient(135deg, #1e3ab8 0%, #7fa8f0 32%, #8e5be8 62%, #f8b8e8 100%)',
+    thumbnail: './wallpapers/prism-thumb.webp',
+    poster: './wallpapers/prism-poster.webp',
+    videoSrc: './wallpapers/prism.mp4',
+  },
+  {
+    id: 'glassy',
+    label: 'Frosted Mint',
+    subtitle: 'Luminous mint beneath architectural frosted glass',
+    category: 'motion',
+    kind: 'video',
+    background:
+      'linear-gradient(145deg, #EFF5F2 0%, #C7F3E9 34%, #3BD2BB 70%, #0AB5A2 100%)',
+    preview:
+      'linear-gradient(145deg, #EFF5F2 0%, #88E7D5 52%, #0AB5A2 100%)',
+    thumbnail: './wallpapers/glassy-thumb.webp',
+    poster: './wallpapers/glassy-poster.webp',
+    videoSrc: './wallpapers/glassy.mp4',
+    isLight: true,
+  },
+  {
+    id: 'aurora',
+    label: 'Northern Glow',
+    subtitle: 'Arctic emerald light over starlit midnight',
+    category: 'motion',
+    kind: 'video',
+    background: 'linear-gradient(145deg, #040b18 0%, #0b2b3c 50%, #16a085 100%)',
+    preview: 'linear-gradient(145deg, #040b18 0%, #0b2b3c 50%, #16a085 100%)',
+    thumbnail: './wallpapers/aurora-thumb.webp',
+    poster: './wallpapers/aurora-poster.webp',
+    videoSrc: './wallpapers/aurora.mp4',
+  },
+  {
+    id: 'kai',
+    label: 'Kai',
+    subtitle: 'Deep indigo current with cobalt sheen',
+    category: 'motion',
+    kind: 'video',
+    background: 'linear-gradient(145deg, #0f172a 0%, #1e3a8a 52%, #38bdf8 100%)',
+    preview: 'linear-gradient(145deg, #0f172a 0%, #1e3a8a 52%, #38bdf8 100%)',
+    thumbnail: './wallpapers/kai-thumb.webp',
+    poster: './wallpapers/kai-poster.webp',
+    videoSrc: './wallpapers/kai.mp4',
+  },
+  {
+    id: 'lagoon',
+    label: 'Lagoon',
+    subtitle: 'Translucent aqua ripples over serene twilight',
+    category: 'motion',
+    kind: 'video',
+    background: 'linear-gradient(145deg, #0a2540 0%, #0077b6 50%, #90e0ef 100%)',
+    preview: 'linear-gradient(145deg, #0a2540 0%, #0077b6 50%, #90e0ef 100%)',
+    thumbnail: './wallpapers/lagoon-thumb.webp',
+    poster: './wallpapers/lagoon-poster.webp',
+    videoSrc: './wallpapers/lagoon.mp4',
+  },
+  {
+    id: 'perla',
+    label: 'Perla',
+    subtitle: 'Soft iridescent pearl gradients in motion',
+    category: 'motion',
+    kind: 'video',
+    background: 'linear-gradient(145deg, #e2e8f0 0%, #c4b5fd 50%, #fbcfe8 100%)',
+    preview: 'linear-gradient(145deg, #e2e8f0 0%, #c4b5fd 50%, #fbcfe8 100%)',
+    thumbnail: './wallpapers/perla-thumb.webp',
+    poster: './wallpapers/perla-poster.webp',
+    videoSrc: './wallpapers/perla.mp4',
+    isLight: true,
+  },
+  {
+    id: 'silk-gold',
+    label: 'Silk Gold',
+    subtitle: 'Warm amber satin flowing across obsidian',
+    category: 'motion',
+    kind: 'video',
+    background: 'linear-gradient(145deg, #1c1917 0%, #78350f 52%, #f59e0b 100%)',
+    preview: 'linear-gradient(145deg, #1c1917 0%, #78350f 52%, #f59e0b 100%)',
+    thumbnail: './wallpapers/silk-gold-thumb.webp',
+    poster: './wallpapers/silk-gold-poster.webp',
+    videoSrc: './wallpapers/silk-gold.mp4',
+  },
+  {
+    id: 'sky',
+    label: 'Daylight Sky',
+    subtitle: 'Drifting sunlit clouds across pale cerulean',
+    category: 'motion',
+    kind: 'video',
+    background: 'linear-gradient(180deg, #1d4ed8 0%, #60a5fa 55%, #dbeafe 100%)',
+    preview: 'linear-gradient(180deg, #1d4ed8 0%, #60a5fa 55%, #dbeafe 100%)',
+    thumbnail: './wallpapers/sky-thumb.webp',
+    poster: './wallpapers/sky-poster.webp',
+    videoSrc: './wallpapers/sky.mp4',
+  },
+  {
+    id: 'watercolor',
+    label: 'Watercolor',
+    subtitle: 'Fluid pastel pigment blending slowly',
+    category: 'motion',
+    kind: 'video',
+    background: 'linear-gradient(135deg, #4f46e5 0%, #ec4899 50%, #fbbf24 100%)',
+    preview: 'linear-gradient(135deg, #4f46e5 0%, #ec4899 50%, #fbbf24 100%)',
+    thumbnail: './wallpapers/watercolor-thumb.webp',
+    poster: './wallpapers/watercolor-poster.webp',
+    videoSrc: './wallpapers/watercolor.mp4',
+  },
+  {
+    id: 'forms',
+    label: 'Forms',
+    subtitle: 'Minimal sculptural monochrome curves',
+    category: 'still',
+    kind: 'image',
+    background: 'linear-gradient(145deg, #18181b 0%, #3f3f46 100%)',
+    preview: 'linear-gradient(145deg, #18181b 0%, #3f3f46 100%)',
+    thumbnail: './wallpapers/forms-thumb.webp',
+    imageSrc: './wallpapers/forms.webp',
+  },
+  {
+    id: 'glint',
+    label: 'Glint',
+    subtitle: 'Crisp studio light refracting through glass',
+    category: 'still',
+    kind: 'image',
+    background: 'linear-gradient(145deg, #09090b 0%, #312e81 100%)',
+    preview: 'linear-gradient(145deg, #09090b 0%, #312e81 100%)',
+    thumbnail: './wallpapers/glint-thumb.webp',
+    imageSrc: './wallpapers/glint.webp',
+  },
+  {
+    id: 'kasane-crimson',
+    label: 'Kasane Crimson',
+    subtitle: 'Layered vermilion & warm shadow folds',
+    category: 'still',
+    kind: 'image',
+    background: 'linear-gradient(145deg, #450a0a 0%, #b91c1c 100%)',
+    preview: 'linear-gradient(145deg, #450a0a 0%, #b91c1c 100%)',
+    thumbnail: './wallpapers/kasane-crimson-thumb.webp',
+    imageSrc: './wallpapers/kasane-crimson.webp',
+  },
+  {
+    id: 'kasane-ochre',
+    label: 'Kasane Ochre',
+    subtitle: 'Terracotta & gold folded paper planes',
+    category: 'still',
+    kind: 'image',
+    background: 'linear-gradient(145deg, #451a03 0%, #d97706 100%)',
+    preview: 'linear-gradient(145deg, #451a03 0%, #d97706 100%)',
+    thumbnail: './wallpapers/kasane-ochre-thumb.webp',
+    imageSrc: './wallpapers/kasane-ochre.webp',
+  },
+  {
+    id: 'kasane-violet',
+    label: 'Kasane Violet',
+    subtitle: 'Deep plum & lavender architectural folds',
+    category: 'still',
+    kind: 'image',
+    background: 'linear-gradient(145deg, #2e1065 0%, #7c3aed 100%)',
+    preview: 'linear-gradient(145deg, #2e1065 0%, #7c3aed 100%)',
+    thumbnail: './wallpapers/kasane-violet-thumb.webp',
+    imageSrc: './wallpapers/kasane-violet.webp',
+  },
+  {
+    id: 'mist',
+    label: 'Mist',
+    subtitle: 'Calm silver atmospheric haze',
+    category: 'still',
+    kind: 'image',
+    background: 'linear-gradient(145deg, #cbd5e1 0%, #64748b 100%)',
+    preview: 'linear-gradient(145deg, #cbd5e1 0%, #64748b 100%)',
+    thumbnail: './wallpapers/mist-thumb.webp',
+    imageSrc: './wallpapers/mist.webp',
+    isLight: true,
+  },
+  {
+    id: 'rings',
+    label: 'Rings',
+    subtitle: 'Concentric dark metallic light rings',
+    category: 'still',
+    kind: 'image',
+    background: 'linear-gradient(145deg, #09090b 0%, #27272a 100%)',
+    preview: 'linear-gradient(145deg, #09090b 0%, #27272a 100%)',
+    thumbnail: './wallpapers/rings-thumb.webp',
+    imageSrc: './wallpapers/rings.webp',
+  },
+]
+
+export function getWallpaper(id: string): WallpaperItem {
+  return WALLPAPERS.find((w) => w.id === id) ?? WALLPAPERS[0]
+}

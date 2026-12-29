@@ -1,0 +1,345 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --background: 30 20% 98%;
+  --foreground: 20 25% 12%;
+  --card: 30 20% 99%;
+  --card-foreground: 20 25% 12%;
+  --popover: 30 20% 99%;
+  --popover-foreground: 20 25% 12%;
+  --primary: 15 65% 45%;
+  --primary-foreground: 30 20% 98%;
+  --secondary: 30 15% 92%;
+  --secondary-foreground: 20 25% 15%;
+  --muted: 30 15% 92%;
+  --muted-foreground: 20 15% 45%;
+  --accent: 45 60% 45%;
+  --accent-foreground: 30 20% 98%;
+  --destructive: 0 84% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 30 15% 85%;
+  --input: 30 15% 85%;
+  --ring: 15 65% 45%;
+  --radius: 0.5rem;
+  --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.36, 0.64, 1);
+
+  --dock3d-slab-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.44) 0%,
+    rgba(232, 238, 250, 0.3) 48%,
+    rgba(190, 202, 224, 0.34) 84%,
+    rgba(255, 255, 255, 0.56) 100%
+  );
+  --dock3d-slab-border: rgba(255, 255, 255, 0.58);
+  --dock3d-slab-shadow:
+    0 18px 34px -8px rgba(15, 20, 40, 0.34),
+    0 4px 12px rgba(15, 20, 40, 0.16),
+    inset 0 -1.5px 2px rgba(255, 255, 255, 0.75),
+    inset 0 1px 1px rgba(255, 255, 255, 0.55);
+  --dock3d-deck-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.3) 0%,
+    rgba(240, 246, 255, 0.08) 55%,
+    rgba(255, 255, 255, 0.24) 100%
+  );
+  --dock3d-deck-border-top: rgba(255, 255, 255, 0.86);
+  --dock3d-deck-border-side: rgba(255, 255, 255, 0.66);
+  --dock3d-deck-border-bottom: rgba(255, 255, 255, 0.9);
+  --dock3d-tooltip-bg: rgba(18, 20, 32, 0.92);
+  --dock3d-tooltip-border: rgba(255, 255, 255, 0.16);
+  --dock3d-tooltip-text: rgba(255, 255, 255, 0.96);
+  --dock3d-dot-bg: rgba(255, 255, 255, 0.88);
+  --dock3d-dot-active: #ffffff;
+  --dock3d-dot-shadow: 0 0 6px rgba(255, 255, 255, 0.72), 0 1px 2px rgba(15, 20, 40, 0.28);
+}
+
+.dark {
+  --background: 20 10% 6%;
+  --foreground: 30 10% 90%;
+  --card: 20 10% 8%;
+  --card-foreground: 30 10% 90%;
+  --popover: 20 10% 8%;
+  --popover-foreground: 30 10% 90%;
+  --primary: 45 60% 55%;
+  --primary-foreground: 20 10% 6%;
+  --secondary: 20 10% 11%;
+  --secondary-foreground: 30 10% 90%;
+  --muted: 20 10% 11%;
+  --muted-foreground: 30 10% 60%;
+  --accent: 15 60% 55%;
+  --accent-foreground: 30 10% 90%;
+  --destructive: 0 62% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 20 10% 16%;
+  --input: 20 10% 16%;
+  --ring: 45 60% 55%;
+
+  --dock3d-slab-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(195, 208, 232, 0.16) 48%,
+    rgba(18, 22, 36, 0.42) 84%,
+    rgba(255, 255, 255, 0.28) 100%
+  );
+  --dock3d-slab-border: rgba(255, 255, 255, 0.34);
+  --dock3d-slab-shadow:
+    0 20px 38px -8px rgba(0, 0, 0, 0.56),
+    0 4px 14px rgba(0, 0, 0, 0.32),
+    inset 0 -1.5px 2px rgba(255, 255, 255, 0.48),
+    inset 0 1px 1px rgba(255, 255, 255, 0.38);
+  --dock3d-deck-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.2) 0%,
+    rgba(225, 235, 255, 0.05) 55%,
+    rgba(255, 255, 255, 0.16) 100%
+  );
+  --dock3d-deck-border-top: rgba(255, 255, 255, 0.68);
+  --dock3d-deck-border-side: rgba(255, 255, 255, 0.44);
+  --dock3d-deck-border-bottom: rgba(255, 255, 255, 0.72);
+  --dock3d-tooltip-bg: rgba(15, 17, 26, 0.94);
+  --dock3d-tooltip-border: rgba(255, 255, 255, 0.18);
+  --dock3d-tooltip-text: rgba(255, 255, 255, 0.96);
+  --dock3d-dot-bg: rgba(255, 255, 255, 0.85);
+  --dock3d-dot-active: #ffffff;
+  --dock3d-dot-shadow: 0 0 8px rgba(255, 255, 255, 0.78), 0 1px 3px rgba(0, 0, 0, 0.42);
+}
+
+[data-font='inter'] {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+[data-font='geist'] {
+  --font-sans: "Geist", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+[data-font='jakarta'] {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  overflow-x: hidden;
+  font-family: var(--font-sans), "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+body {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+code,
+pre,
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* 3D Glass Dock */
+.dock-3d-slab {
+  background: var(--dock3d-slab-bg);
+  border: 1px solid var(--dock3d-slab-border);
+  box-shadow: var(--dock3d-slab-shadow);
+  backdrop-filter: blur(22px) saturate(190%);
+  -webkit-backdrop-filter: blur(22px) saturate(190%);
+}
+
+.dock-3d-deck {
+  background: var(--dock3d-deck-bg);
+  border-top: 1.2px solid var(--dock3d-deck-border-top);
+  border-left: 1px solid var(--dock3d-deck-border-side);
+  border-right: 1px solid var(--dock3d-deck-border-side);
+  border-bottom: 1.4px solid var(--dock3d-deck-border-bottom);
+  box-shadow: inset 0 1px 4px rgba(255, 255, 255, 0.26);
+}
+
+.dock-3d-cap-left {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.44) 0%,
+    rgba(240, 248, 255, 0.18) 32%,
+    rgba(255, 255, 255, 0.04) 70%,
+    transparent 100%
+  );
+}
+
+.dock-3d-cap-right {
+  background: linear-gradient(
+    270deg,
+    rgba(255, 255, 255, 0.44) 0%,
+    rgba(240, 248, 255, 0.18) 32%,
+    rgba(255, 255, 255, 0.04) 70%,
+    transparent 100%
+  );
+}
+
+.dock-3d-lip {
+  background: linear-gradient(90deg, #ffffff1a, #ffffffd1 14%, #fffffff0, #ffffffd1 86%, #ffffff1a);
+}
+
+.dock-3d-spotlight {
+  background: radial-gradient(
+    ellipse 55% 85% at 50% 45%,
+    rgba(255, 255, 255, 0.42) 0%,
+    rgba(230, 242, 255, 0.16) 46%,
+    transparent 76%
+  );
+  will-change: transform, opacity;
+}
+
+.dock-3d-slot {
+  contain: layout style;
+}
+
+.dock-3d-visual {
+  transform-origin: center bottom;
+  will-change: transform;
+  transition: transform 0.14s var(--ease-out);
+}
+
+.dock-3d-btn {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.11s var(--ease-out);
+}
+
+.dock-3d-btn:active {
+  transform: scale(0.96);
+}
+
+.dock-3d-dot {
+  background-color: var(--dock3d-dot-bg);
+  box-shadow: var(--dock3d-dot-shadow);
+}
+
+.dock-3d-dot-active {
+  background-color: var(--dock3d-dot-active);
+}
+
+.dock-3d-tooltip {
+  background: var(--dock3d-tooltip-bg);
+  border: 1px solid var(--dock3d-tooltip-border);
+  color: var(--dock3d-tooltip-text);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.36);
+  opacity: 0;
+  transform: translate3d(-50%, 5px, 0) scale(0.96);
+  transform-origin: center bottom;
+  transition: opacity 0.1s var(--ease-out), transform 0.11s var(--ease-out);
+}
+
+.dock-3d-tooltip-arrow {
+  background: var(--dock3d-tooltip-bg);
+  border-right: 1px solid var(--dock3d-tooltip-border);
+  border-bottom: 1px solid var(--dock3d-tooltip-border);
+}
+
+.dock-3d-item:has(.dock-3d-btn:focus-visible) .dock-3d-tooltip,
+.dock-3d-item:hover .dock-3d-tooltip {
+  opacity: 1;
+  transform: translate3d(-50%, 0, 0) scale(1);
+}
+
+.dock-3d-launching {
+  animation: dock-3d-launch 0.42s var(--ease-out);
+}
+
+@keyframes dock-3d-launch {
+  0% { transform: translateY(0); }
+  30% { transform: translateY(-16px); }
+  55% { transform: translateY(0); }
+  75% { transform: translateY(-7px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes ganos-eq-bar {
+  0%, 100% { transform: scaleY(0.28); }
+  50% { transform: scaleY(1); }
+}
+
+.eq-bar {
+  transform-origin: bottom center;
+  animation: ganos-eq-bar 0.8s ease-in-out infinite;
+}
+
+@keyframes marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  animation: marquee-scroll 22s linear infinite;
+}
+
+/* Lined notepad paper */
+.memo-lined {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 23px,
+    rgba(138, 128, 107, 0.16) 23px,
+    rgba(138, 128, 107, 0.16) 24px
+  );
+  background-position: 0 6px;
+}
+
+/* Subtle custom scrollbars inside windows */
+.os-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.os-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.os-scroll::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.35);
+  border-radius: 9999px;
+}
+.os-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 128, 0.55);
+}
+
+/* Mobile hide scrollbar cleanly */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dock-3d-launching,
+  .eq-bar,
+  .marquee-track {
+    animation: none !important;
+  }
+  .dock-3d-visual {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print CV styling */
+@media print {
+  body, html, #app {
+    overflow: visible !important;
+    height: auto !important;
+    background: #fff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
